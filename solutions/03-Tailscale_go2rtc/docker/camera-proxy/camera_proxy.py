@@ -92,6 +92,6 @@ class CameraProxyHandler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    server = HTTPServer(("127.0.0.1", PORT), CameraProxyHandler)
-    print(f"Proxy kamery nasluchuje na 127.0.0.1:{PORT}")
+    server = HTTPServer(("0.0.0.0", PORT), CameraProxyHandler)
+    print(f"Proxy kamery nasluchuje na 0.0.0.0:{PORT}")
     server.serve_forever()

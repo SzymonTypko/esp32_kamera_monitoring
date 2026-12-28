@@ -18,6 +18,7 @@ void setup() {
     }
 
     WiFi.mode(WIFI_STA);
+    WiFi.setSleep(false);
     WiFi.begin(WifiConfig::ssid, WifiConfig::password);
 
     while (WiFi.status() != WL_CONNECTED) {
